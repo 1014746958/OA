@@ -1,0 +1,11 @@
+本sql脚本是navicat 导出的,建议同样用navicat导入，以免乱码（
+通用部署演示视频  链接：http://pan.baidu.com/s/1jHDc3Ls 密码：c7b3）
+
+mysql版本为 5.6  5.7 
+
+链接：http://pan.baidu.com/s/1b9EULo 密码：k49b  mysql5.6
+
+导入有问题的话，看部署视频的导入方式
+
+mac linux下数据库表名设置下忽略大小写 
+
